@@ -1,0 +1,433 @@
+/* ========== Card & Page Layout ========== */
+.spiderwares_page .card {
+    border-color: #eee;
+    max-width: 100%;
+}
+
+/* ========== Nav Tabs ========== */
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper {
+    border-color: #eee;
+}
+
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper a.nav-tab-active,
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper a:hover {
+    background-color: #fafafa;
+    border-color: #fafafa;
+}
+
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper a {
+    margin-left: 0;
+    margin-right: 7px;
+    padding: 10px 20px;
+    outline: none;
+    box-shadow: none;
+    border-color: #eee;
+    background-color: #e5e5e5;
+}
+
+.spiderwares_settings_page .spiderwares_settings_page_content {
+    border-width: 0 1px 1px 1px;
+    border-style: solid;
+    border-color: #eee;
+    background-color: #fff;
+    display: inline-block;
+    width: 100%;
+    margin: 0;
+}
+
+.spiderwares_settings_page .spiderwares_settings_page_content table tr.heading {
+    border-bottom: 1px dashed #eeeeee;
+}
+
+.spiderwares_settings_page .spiderwares_settings_page_content table {
+    margin: 0;
+    padding: 0;
+    border-spacing: 0;
+    border-collapse: unset;
+}
+
+.spiderwares_settings_page .spiderwares_settings_page_content table tr th,
+.spiderwares_settings_page .spiderwares_settings_page_content table tr td {
+    padding: 15px 20px;
+    border-bottom: 1px dashed #eee;
+}
+
+.spiderwares_settings_page .sasws-rules-page table tr th,
+.spiderwares_settings_page .sasws-rules-page table tr td {
+    border-bottom: 1px dashed #eee;
+}
+
+.spiderwares_settings_page .spiderwares_settings_page_content table tr.submit p {
+    margin: 0;
+    padding: 0;
+}
+.spiderwares_settings_page .spiderwares_settings_page_content table .heading th {
+    border-left: 4px solid black;
+    font-size: 16px;
+    padding: 12px 20px;
+    background-color: #eaf3fb;
+}
+
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper {
+    border-bottom: none; 
+    border-left: 1px solid #dee2e6 ; 
+}
+ 
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper a.nav-tab-active,
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper a:hover {
+    background-color: #eaf3fb;
+    border-bottom-color: #eaf3fb; 
+    color: #444242 !important;
+}
+ 
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper a.nav-tab-active svg path,
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper a:hover svg path {
+    fill: #000000 !important;
+}
+ 
+.spiderwares_settings_page .spiderwares_settings_page_nav .nav-tab-wrapper a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 0;
+    margin-right: 0;
+    outline: none;
+    box-shadow: none;
+    border-width: 1px 1px 1px 0px;
+    border-style: solid;
+    border-image: initial;
+    border-color: #dee2e6;
+    padding: 10px 20px;
+    background-color: #ffffff; 
+}
+p.submit {
+    margin-left: 20px;
+}
+.sasws_subscribe_rule_link, .sasws_cart_rule_link {
+    font-weight: 700;
+}
+select.sasws-select, input.sasws-text, input.sasws-input{
+    width: 400px;
+    height: 35px;
+    padding: 0px 10px;
+    border: 1px solid #646464;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.sasws-group-select select {
+    width: 200px;
+    height: 35px;
+    padding: 0px 10px;
+    border: 1px solid #646464;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.spiderwares_settings_page_nav .nav-tab-wrapper .sasws-tab-inner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/*===== Group ====== */
+
+.sasws-group-field tr th {
+    padding: 10px 0;
+    padding-left: 10px;
+    width: 100px;
+}
+
+.sasws-group-inputs{
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.sasws-group-inputs select, input.sasws-number {
+    width: 194px;
+    height: 36px;
+    padding: 0px 10px;
+    font-size: 14px;
+    border: 1px solid #646464;
+    border-radius: 6px;
+}
+
+.sasws-interval-wrapper {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.sasws-interval-header,
+.sasws-interval-row {
+    display: flex;
+    padding: 10px 10px;
+    align-items: flex-start;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.sasws-interval-header {
+    background: #f6f7f7;
+    font-weight: 500;
+}
+
+.sasws-interval-col {
+    flex: 1;
+    padding-right: 15px;
+}
+
+.sasws-interval-col select {
+    width: 100%;
+    max-width: 200px;
+}
+
+/* ========= Rules ======== */
+
+.sasws-add-rule-btn {
+    margin-right: 5px;
+    margin-top: 25px;
+}
+
+.sasws-rules-page .sasws-rules-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sasws-cart-rules-link {
+    text-decoration: none;
+}
+
+.sasws-empty-state {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.sasws-empty-state .sasws-empty-description{
+    margin-top: 0px;
+    margin-bottom: 9px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #6c757d;
+    line-height: 1.7;
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.sasws-empty-actions {
+    display: inline-flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.sasws-empty-actions .button {
+    display: inline-flex;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.6;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.sasws-create-plan-btn.button-primary {
+    background-color: #005faa;
+    color: #fff;
+    border-color: #005faa;
+}
+
+.sasws-create-rule-btn.disabled {
+    background-color: #b3c7d6;
+    color: #fff;
+    border: 1px solid #9bb3c6;
+    cursor: pointer;
+    opacity: 0.65;
+}
+
+/* ===== Subscribe Plan Status ===== */
+.sasws-status-badge {
+    padding: 9px 9px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    text-align: center;
+}
+.sasws-status-active {
+    background-color: #d4edda;
+    color: #155724;
+}
+.sasws-status-inactive {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.sasws-heading {
+    text-decoration: none;
+    color: #000000;
+}
+.sasws-heading, a.sasws-create-rule-btn:hover,
+a.sasws-create-rule-btn:focus {
+    color: inherit;
+    background-color: none !important;
+    text-decoration: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+.sasws-heading, a.sasws-cart-rules-link:focus{
+    box-shadow: none !important;
+    color: none !important;
+}
+
+.wp-header-end {
+    margin-bottom: 20px;
+}
+.heading th {
+    padding: 5px 0px 0px 0px;
+}
+
+/* =======Rule page styles ====== */
+.sasws-rule-title-input {
+    font-size: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.sasws-rule-desc-label {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.sasws-rule-desc-note {
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* ==== Rule Data ====== */
+.sasws-tabs-wrapper .sasws-tabs { display: flex; margin-bottom: 10px; border-bottom: 1px solid #ccc; }
+.sasws-tabs-wrapper .sasws-tabs li {
+    padding: 0px 12px;
+    margin-right: 10px;
+    cursor: pointer;
+    background: #ebebeb;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    color: #0C98EB;
+    margin-bottom: 0;
+}
+
+.sasws-tabs-wrapper .sasws-tabs li.active {
+    background: #fff;
+    font-weight: 600;
+}
+
+.sasws-tabs-wrapper .sasws-tabs li p {
+    font-size: 14px;
+}
+.sasws-tabs-wrapper .sasws-tab-content { 
+    display: none; 
+    background: #fff; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+}
+.sasws-tabs-wrapper .sasws-tab-content.active { 
+    display: block; 
+}
+.sasws-tabs-wrapper .sasws_product_filter, .sasws_user_filter  { 
+    width: 100%; 
+}
+.sasws-tabs-wrapper .select2-container--default .select2-selection--multiple {
+    padding: 10px;
+    height: 6%;
+}
+
+.sasws-tabs-wrapper .sasws-tabs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    border-bottom: 1px solid #ccc;
+}
+
+.sasws-tabs-wrapper .sasws-tab-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+/* ===== SubTotal For Rules Cart ===== */
+.sasws-subtotal-field {
+    width: 70%;
+}
+/* ============= Plans Field disabled =========== */
+.sasws-interval-inputs select:disabled {
+    background: #f7f7f7;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/*===== Selected Plans ==== */
+.sasws-selected-plans {
+    list-style: none;
+    margin: 0;
+}
+
+.sasws-plan-item {
+    font-size: 14px;
+    color: #2271b1;
+    font-weight: 600;
+}
+
+.post-type-subscribe_rule .column-slug {
+    width: auto !important;
+}
+
+/*  ==== Alert Modal ==== */
+.sasws-modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sasws-modal-box {
+    background: #02213a;
+    padding: 30px 30px;
+    border-radius: 8px;
+    max-width: 500px;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.sasws-modal-box .button{
+    margin-top: 20px;
+    color: #1a1919;
+    background: #04e3eb;
+    border-color: transparent;
+}
+
+.sasws-modal-box .button:hover{
+    background: #04e3eb;
+    border-color: #04e3eb;
+    color:#1a1919;
+}
+.sasws-modal-box .button:focus{
+    border-color: none;
+    box-shadow: none;
+}
